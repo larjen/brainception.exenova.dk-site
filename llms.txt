@@ -1,0 +1,29 @@
+# Brainception
+
+> Brainception is a knowledge bank you use through your AI agent. It organizes your knowledge and experience in one place. It does the menial work, and you do the thinking.
+
+## What it is for
+
+- **Build on what you already know**, instead of starting over.
+- **Get into a new subject quickly**, through its claims and arguments.
+- **See connections you were not looking for**, including the ones that contradict you.
+- **Keep track** of your career, job applications, publications, projects, journal and more.
+
+The bank holds only what you put into it. Your AI agent knows more from its training, but only what is in the bank is tied to a source. The bank does not say who is right, and it does not write for you.
+
+The bank is plain Markdown files in a folder on your own computer. You can read it in [Obsidian](https://obsidian.md).
+
+## Examples
+
+- [Examples](https://brainception.exenova.dk/examples/): Six tasks, each shown in a small demo bank about learning and memory. The owner, Alex, is invented. The sources are real.
+- [Take notes](https://brainception.exenova.dk/examples/notes/): You read or watch something worth keeping. The bank files it with its source and quotes, in context with your other notes and opinions.
+- [Explore a subject](https://brainception.exenova.dk/examples/explore/): You want to understand a subject. The bank lays out the claims and the arguments, who holds them and where they contradict each other.
+- [Spar and learn](https://brainception.exenova.dk/examples/spar/): You think a question through. The bank sets your earlier notes and opinions against it and saves the conversation.
+- [Write and publish](https://brainception.exenova.dk/examples/write/): You write. The bank checks each point against your notes, keeps the versions and builds the file you publish.
+- [Career record and sparring](https://brainception.exenova.dk/examples/career/): Gather your jobs, education and courses in one place. Then spar about your strengths, what you are missing and where to go next, and write applications from it.
+- [Keep track](https://brainception.exenova.dk/examples/track/): You do the work. The bank holds your todo list, each project's next step and your journal.
+
+## Install
+
+- [Install](https://brainception.exenova.dk/install/): You install Brainception by asking your AI agent to do it.
+- [github.com/larjen/brainception 1.0.0](https://github.com/larjen/brainception)
