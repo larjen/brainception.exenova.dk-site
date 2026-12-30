@@ -26,4 +26,4 @@ The bank is plain Markdown files in a folder on your own computer. You can read 
 ## Install
 
 - [Install](https://brainception.exenova.dk/install/): You install Brainception by asking your AI agent to do it.
-- [github.com/larjen/brainception 1.0.0](https://github.com/larjen/brainception)
+- [github.com/larjen/brainception 1.1.0](https://github.com/larjen/brainception)
